@@ -35,5 +35,5 @@ _**Подготовка к экзамену:**_
 * [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
 * [http://www.sublimetext.com/](http://www.sublimetext.com/)
 
-Домашняя страница песочницы лабораторных работ по курсу ИТ:
+## Домашняя страница песочницы лабораторных работ по курсу ИТ:
 [Основной репозиторий](https://github.com/stankin/inet-2018)
