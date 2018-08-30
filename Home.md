@@ -8,9 +8,9 @@ _**Лабораторная работа №2 "Разработка просто
 
 _**Лабораторная работа №3 "Настройка локальной сети передачи данных":**_
 Настройка коммутаторов и маршрутизаторов
-Описание лабораторной
-ПО есть на Яндекс-диск С.Е.Сосенушкина
-Ссылка на цикл статей, которые будут полезны для выполнения работы и тех, кому интересна тема сетей
+[Описание лабораторной](https://yadi.sk/i/lefPoOFy3NdQfT)
+ПО есть [на Я.Диск Сосенушкина](https://yadi.sk/d/dbLiJelN3MguY3)
+[Цикл сопутствующих статей](https://habrahabr.ru/post/134892/), которые будут полезны для выполнения работы и тех, кому интересна тема сетей
 
 _**Подготовка к экзамену:**_
 Самооценка прохождения теста по инновациям, формулировка одного вопроса по теме "Интернет-технологии" в одной из форм, встречающихся в тесте (выбор одного, выбор многих, упорядочивание, соответствие)
@@ -26,14 +26,14 @@ _**Подготовка к экзамену:**_
 цитаты с исходными кодами
 скриншоты
 Для написания кода личной страницы и веб-приложения рекомендуется использовать:
-https://html5book.ru/
-http://htmlbook.ru/
-http://javascript.ru/
-https://learn.javascript.ru/
-https://www.codecademy.com/
-http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты
-https://notepad-plus-plus.org/
-http://www.sublimetext.com/
+* [https://html5book.ru/](https://html5book.ru/)
+* [http://htmlbook.ru/](http://htmlbook.ru/)
+* [http://javascript.ru/](http://javascript.ru/)
+* [https://learn.javascript.ru/](https://learn.javascript.ru/)
+* [https://www.codecademy.com/](https://www.codecademy.com/)
+* [http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты](http://www.w3schools.com/html/html_intro.asp)
+* [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
+* [http://www.sublimetext.com/](http://www.sublimetext.com/)
 
 Домашняя страница песочницы лабораторных работ по курсу ИТ:
-https://github.com/stankin/inet-2018 - репозиторий
+[Основной репозиторий](https://github.com/stankin/inet-2018)
