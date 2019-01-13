@@ -2,7 +2,7 @@
 
 Вопрос 2 подготовил https://github.com/ViktorShlaev[Виктор Шлаев(ИДМ-18-05)]
 
-Вопрос 2 Выполнила https://github.com/YoumaDIAKITE [Юма Дьяките (ИДМ-18-02)]
+Вопрос 2 Выполнила https://github.com/YoumaDIAKITE[Юма Дьяките (ИДМ-18-02)]
 
 *ВОПРОС 1*
 
